@@ -5,20 +5,20 @@
 class EcsTool < Formula
   desc ""
   homepage ""
-  version "1.11.3"
+  version "1.12.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/springload/ecs-tool/releases/download/v1.11.3/ecs-tool_1.11.3_darwin_amd64.tar.gz"
-      sha256 "517e1a87a718b52fbcdf1ddaff9f78a274ec0913cbbe2ce5797e79468b7090bb"
+      url "https://github.com/springload/ecs-tool/releases/download/v1.12.0/ecs-tool_1.12.0_darwin_amd64.tar.gz"
+      sha256 "7e98c8012bb08ba01ea8f329f9dfdfd1d0447d1bd6659898783ffcabb34a12fb"
 
       define_method(:install) do
         bin.install "ecs-tool"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/springload/ecs-tool/releases/download/v1.11.3/ecs-tool_1.11.3_darwin_arm64.tar.gz"
-      sha256 "a486e92776c4e92a3f38de47aaa140110f233689b9ba245f286a48073f255c80"
+      url "https://github.com/springload/ecs-tool/releases/download/v1.12.0/ecs-tool_1.12.0_darwin_arm64.tar.gz"
+      sha256 "7d1eda804b01c65e419fc1fb15bddc1a92df56c394a6381b5a047743538b3287"
 
       define_method(:install) do
         bin.install "ecs-tool"
@@ -28,15 +28,15 @@ class EcsTool < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/springload/ecs-tool/releases/download/v1.11.3/ecs-tool_1.11.3_linux_amd64.tar.gz"
-      sha256 "214385035909f34423722220d43c69066b7fc185756ea84a0f428c673a61ef09"
+      url "https://github.com/springload/ecs-tool/releases/download/v1.12.0/ecs-tool_1.12.0_linux_amd64.tar.gz"
+      sha256 "d64d625e3945500230e69730f030a758ad00a78adfe951c22070e43889e105a9"
       define_method(:install) do
         bin.install "ecs-tool"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/springload/ecs-tool/releases/download/v1.11.3/ecs-tool_1.11.3_linux_arm64.tar.gz"
-      sha256 "cbd45fa05a9dfe7ecfb35d40abadd5ceb56a9bc1f6bb01f7a585ddd125ae6899"
+      url "https://github.com/springload/ecs-tool/releases/download/v1.12.0/ecs-tool_1.12.0_linux_arm64.tar.gz"
+      sha256 "d3b6ccf98316622eaa3fb0e18f58b29984012062acf37fb53683061c9b203378"
       define_method(:install) do
         bin.install "ecs-tool"
       end
