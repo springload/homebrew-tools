@@ -5,20 +5,20 @@
 class AwsSsh < Formula
   desc ""
   homepage ""
-  version "2.5.1"
+  version "2.5.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/springload/aws-ssh/releases/download/v2.5.1/aws-ssh_2.5.1_darwin_amd64.tar.gz"
-      sha256 "5727494699de9836b5853b41856cd601b1e2c90175fa3ca3a38a0f7d1e7c3481"
+      url "https://github.com/springload/aws-ssh/releases/download/v2.5.2/aws-ssh_2.5.2_darwin_amd64.tar.gz"
+      sha256 "c1966330b5e4cc183847e6c97c6878ba9d5afac6243d53709165076f6d266460"
 
       define_method(:install) do
         bin.install "aws-ssh"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/springload/aws-ssh/releases/download/v2.5.1/aws-ssh_2.5.1_darwin_arm64.tar.gz"
-      sha256 "a7dc97f64a9f4a6b5cecdff893e574f2497a2ae11c91c245b0bad41e406c178c"
+      url "https://github.com/springload/aws-ssh/releases/download/v2.5.2/aws-ssh_2.5.2_darwin_arm64.tar.gz"
+      sha256 "5c43c3b65605ca9a8e9d49d7db24d33a8cac296fa85a93ddca35e59e746f81cb"
 
       define_method(:install) do
         bin.install "aws-ssh"
@@ -28,15 +28,15 @@ class AwsSsh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/springload/aws-ssh/releases/download/v2.5.1/aws-ssh_2.5.1_linux_amd64.tar.gz"
-      sha256 "f2852e821f9462f529da073e15e79f1e1707a8ae7d33b80dd4c1daa74f02b0a8"
+      url "https://github.com/springload/aws-ssh/releases/download/v2.5.2/aws-ssh_2.5.2_linux_amd64.tar.gz"
+      sha256 "11edb93b3038cb827a089d29ceaf3368a61542e1451816cb4a41c5d0d494e501"
       define_method(:install) do
         bin.install "aws-ssh"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/springload/aws-ssh/releases/download/v2.5.1/aws-ssh_2.5.1_linux_arm64.tar.gz"
-      sha256 "9ddbe9965b8d77e52ca40bf4c5fe43b3293c3e7f2309e75020617bdf60d267fd"
+      url "https://github.com/springload/aws-ssh/releases/download/v2.5.2/aws-ssh_2.5.2_linux_arm64.tar.gz"
+      sha256 "df5bd7b06771895b03297577754baa9a35a639921c0c402f8bacc71a188f1385"
       define_method(:install) do
         bin.install "aws-ssh"
       end
